@@ -52,3 +52,9 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .ecg-caption{font-size:.78rem;font-weight:750;letter-spacing:.02em;margin-bottom:9px;color:var(--text,#172033)}
 .ecg-lesson svg{display:block;width:100%;height:auto;border-radius:8px}
 .ecg-lesson small{display:block;margin-top:9px;line-height:1.45;color:var(--muted,#667085)}
+
+/* MEDSIM AI v1.7 — radiology teaching schematic */
+.ecg-lesson{margin:14px 0 4px;padding:12px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:var(--surface,#fff);overflow:hidden}
+.ecg-caption{font-size:.78rem;font-weight:750;letter-spacing:.02em;margin-bottom:9px;color:var(--text,#172033)}
+.ecg-lesson svg{display:block;width:100%;height:auto;border-radius:8px}
+.ecg-lesson small{display:block;margin-top:9px;line-height:1.45;color:var(--muted,#667085)}
