@@ -8,3 +8,29 @@
 
 /* v1.3 — simulated clinical evolution */
 .outcome{border-left:4px solid #64748b;margin:18px 0}.outcome.stabilizing{border-left-color:#16845b}.outcome.deterioration{border-left-color:#d08a27}.outcome.critical{border-left-color:#c33b45}.outcome h4{margin:8px 0}.outcome small{display:block;color:var(--muted,#687386);line-height:1.5;margin-top:10px}
+
+/* MEDSIM AI — immersive navigation layer */
+:root{--ease-out:cubic-bezier(.22,.8,.25,1);--shadow-soft:0 12px 32px rgba(16,38,59,.07)}
+html{scroll-behavior:smooth}body{overscroll-behavior-y:contain;-webkit-tap-highlight-color:transparent}
+button,.nav,.case-card,.module,.choice,.stats article{transition:transform .22s var(--ease-out),box-shadow .22s var(--ease-out),background-color .22s ease,border-color .22s ease,color .22s ease}
+button:active,.choice:active{transform:scale(.97)}
+button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visible{outline:3px solid #62b8c4;outline-offset:3px}
+.view.active{animation:view-enter .34s var(--ease-out) both}
+@keyframes view-enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.nav{position:relative;overflow:hidden}.nav.active{box-shadow:inset 3px 0 #70c8d0}.nav.active:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(112,200,208,.09),transparent);pointer-events:none}
+.case-card,.module,.stats article,.progress-panel>div{box-shadow:0 2px 10px rgba(16,38,59,.025)}
+.case-card:hover,.module:hover,.stats article:hover,.progress-panel>div:hover{transform:translateY(-3px);box-shadow:var(--shadow-soft);border-color:#c9dfe5}
+.launch,.text-btn{transition:color .18s ease,transform .18s ease}.launch:hover,.text-btn:hover{color:#145b78;transform:translateX(2px)}
+.choice{min-height:48px;line-height:1.45}.choice.selected{box-shadow:0 0 0 2px rgba(57,140,160,.12)}
+.primary,.secondary{transition:transform .2s var(--ease-out),box-shadow .2s ease,filter .2s ease}.primary:hover{filter:brightness(1.04);box-shadow:0 7px 18px rgba(26,107,125,.2)}
+.stepper .step{transition:color .2s ease,transform .2s ease}.stepper .step.active{transform:scale(1.04)}
+#sim-content{animation:content-enter .28s var(--ease-out) both}@keyframes content-enter{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){
+ .app-shell{display:block;padding-bottom:76px}.sidebar{position:fixed;z-index:30;left:0;right:0;bottom:0;width:100%;height:70px;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0;box-shadow:0 -8px 28px rgba(16,38,59,.14);background:rgba(16,38,59,.97);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+ .brand,.side-foot{display:none}nav#nav{height:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;align-items:stretch}
+ .nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:5px 2px;border-radius:11px;font-size:17px;min-width:0}.nav span{display:block;margin:0;font-size:9px;line-height:1.15;text-align:center;white-space:normal;letter-spacing:0;font-weight:600}.nav.active{background:#244b63;box-shadow:inset 0 -2px #70c8d0}.nav.active:after{display:none}
+ main{padding:0 13px 30px}.topbar{position:sticky;top:0;z-index:10;background:rgba(245,248,250,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+ .view.active{animation-duration:.26s}.sim-head{position:sticky;top:82px;z-index:8;background:rgba(245,248,250,.94);padding:8px 0;backdrop-filter:blur(10px)}
+ .case-card{border-radius:15px}.case-card:active{transform:scale(.985)}.primary,.secondary{min-height:44px}.choice{min-height:52px}.notice{border-radius:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
