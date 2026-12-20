@@ -34,3 +34,14 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
  .case-card{border-radius:15px}.case-card:active{transform:scale(.985)}.primary,.secondary{min-height:44px}.choice{min-height:52px}.notice{border-radius:12px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Live progress and feedback */
+.live-selection{display:flex;align-items:center;gap:9px;margin:12px 0 15px;padding:9px 11px;background:#f2f8fa;border:1px solid #e0edf0;border-radius:9px;color:#527183;font-size:10px;animation:content-enter .22s ease both}
+.live-selection>span:first-child{flex:1;font-weight:600}.live-selection small{font-variant-numeric:tabular-nums;color:#287b91;font-weight:700}
+.selection-track{height:5px;width:64px;overflow:hidden;border-radius:8px;background:#dce9ed}.selection-track i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#2876a8,#70c8c5);transition:width .25s ease}
+.stepper .step{white-space:nowrap}.stepper .step.active{color:#287b91}.stepper i{position:relative;overflow:hidden;border-radius:5px;background:#dfe9ed}.stepper .step.active+i{background:linear-gradient(90deg,#70c8c5 50%,#dfe9ed 50%)}
+.check{transition:background .18s ease,border-color .18s ease,transform .18s ease}.check:has(input:checked){background:#eff8f8;border-color:#9bcbd0}.check input{width:17px;height:17px;flex:0 0 auto;margin-top:1px}
+.result-box{animation:content-enter .28s var(--ease-out) both}.result-box:nth-of-type(2){animation-delay:.04s}.result-box:nth-of-type(3){animation-delay:.08s}
+.score-ring{display:inline-grid;place-items:center;min-width:66px;min-height:66px;margin:0 0 8px;border:5px solid #dceff0;border-right-color:#287b91;border-radius:50%;animation:score-pop .55s var(--ease-out) both}
+@keyframes score-pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+@media(max-width:600px){.live-selection{position:sticky;top:145px;z-index:5;box-shadow:0 3px 12px rgba(16,38,59,.05)}.selection-track{width:48px}.stepper{gap:6px}.stepper i{width:16px}.stepper small{font-size:9px}}
