@@ -32,3 +32,10 @@ Prototype pédagogique, non dispositif médical et non système d'aide à la dé
 - Chaque image comporte son contexte pédagogique, sa provenance et son statut de licence; ouverture en taille originale.
 - Images hébergées sur Wikimedia Commons, chargées en ligne (connexion nécessaire). Les résultats des cas simulés restent distincts de ces images de référence.
 - Les images ne sont pas attribuées au patient simulé et ne constituent pas un diagnostic.
+
+
+### v2.1 — visualiseur DICOM local
+- Intégration de Cornerstone (licence MIT), dicom-parser et WADO Image Loader pour charger des fichiers DICOM depuis l’appareil.
+- Import local de plusieurs fichiers, navigation dans les images d’une série, zoom, déplacement, inversion et réglage simplifié de fenêtre/niveau.
+- Métadonnées techniques non identifiantes affichées; aucune transmission des fichiers vers un serveur MEDSIM.
+- Module 2D pédagogique uniquement : compatibilité dépendante du transfert syntax et du navigateur; pas de PACS, pas de certification et pas d’usage diagnostique.
