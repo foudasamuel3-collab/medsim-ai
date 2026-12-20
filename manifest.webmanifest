@@ -1,1 +1,17 @@
-{"name":"MEDSIM AI — Clinical Training","short_name":"MEDSIM AI","start_url":"./","display":"standalone","background_color":"#f5f8fa","theme_color":"#10263b","description":"Simulateur pédagogique médical bilingue français-russe."}
+{
+  "name": "MEDSIM AI — Clinical Training",
+  "short_name": "MEDSIM AI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071b52",
+  "theme_color": "#0755b9",
+  "description": "Simulateur pédagogique médical bilingue français-russe.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
