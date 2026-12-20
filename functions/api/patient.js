@@ -1,11 +1,11 @@
-const MODEL='@cf/qwen/qwen3.8-27b';
+const MODEL='@cf/google/gemma-4-26b-a4b-it';
 const json=(body,status=200)=>new Response(JSON.stringify(body),{status,headers:{'content-type':'application/json; charset=utf-8','cache-control':'no-store'}});
 const clean=(value,max=1200)=>typeof value==='string'?value.replace(/[<>]/g,'').slice(0,max):'';
 const recentRequests=new Map();
 export async function onRequestPost({request,env}){
  if(!env.AI||typeof env.AI.run!=='function')return json({error:'AI binding is not configured'},503);
  const ip=request.headers.get('CF-Connecting-IP')||'unknown';const now=Date.now();const previous=(recentRequests.get(ip)||[]).filter(t=>now-t<60000);if(previous.length>=12)return json({error:'Rate limit exceeded'},429);previous.push(now);recentRequests.set(ip,previous);
- let body;try{body=await request.json()}catch{return json({error:'Invalid JSON'},400)}
+ const length=Number(request.headers.get('content-length')||0);if(length>14000)return json({error:'Request too large'},413);let body;try{body=await request.json()}catch{return json({error:'Invalid JSON'},400)}
  const language=body.language==='ru'?'ru':'fr';const scenario=body.scenario||{};if(!['acs','pe','preeclampsia','pph'].includes(scenario.id))return json({error:'Unknown scenario'},400);
  const question=clean(body.question,600).trim();if(!question)return json({error:'Question required'},400);
  const history=Array.isArray(body.history)?body.history.slice(-10).map(m=>({role:m.role==='assistant'?'assistant':'user',content:clean(m.content,700)})).filter(m=>m.content):[];
