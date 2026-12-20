@@ -26,3 +26,9 @@ Prototype pédagogique, non dispositif médical et non système d'aide à la dé
 - Ajout d’une restitution de l’évolution après les décisions : stabilisation initiale plausible, risque persistant/aggravation ou risque lié à une action dangereuse.
 - Priorités initiales propres à chacun des quatre scénarios (SCA, EP, prééclampsie, hémorragie du post-partum).
 - Le moteur ne calcule pas de constantes physiologiques et ne prédit pas l’évolution réelle ; il explique l’impact pédagogique des décisions.
+
+### v2.0 — atelier d’imagerie médicale
+- Galerie intégrée de vraies images radiologiques de référence : angioscanner thoracique d’embolie pulmonaire et radiographie thoracique annotée.
+- Chaque image comporte son contexte pédagogique, sa provenance et son statut de licence; ouverture en taille originale.
+- Images hébergées sur Wikimedia Commons, chargées en ligne (connexion nécessaire). Les résultats des cas simulés restent distincts de ces images de référence.
+- Les images ne sont pas attribuées au patient simulé et ne constituent pas un diagnostic.
