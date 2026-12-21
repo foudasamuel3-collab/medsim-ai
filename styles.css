@@ -438,3 +438,18 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .outcome.critical{border:1px solid #d59a68;background:linear-gradient(145deg,#fffaf2,#f8eadc)}
 .outcome.complication{border:1px solid #c9d9df;background:linear-gradient(145deg,#f8fcfd,#edf4f6)}
 @media(max-width:600px){.complication-panel{padding:12px}.complication-head{flex-direction:column}.complication-flag{align-self:flex-start}}
+
+
+/* v2.24 — structured adverse-event and causality debrief */
+.causality-debrief{margin:14px 0;padding:17px;border:1px solid #d6e4e8;border-radius:16px;background:linear-gradient(145deg,#fbfdfe,#f0f6f7);box-shadow:0 8px 22px #17394a08}
+.causality-debrief h4{margin:5px 0 10px;color:#234b5c;font-size:15px}
+.causality-interpretation{margin:0 0 13px;padding:11px 12px;border-left:3px solid #438fa0;border-radius:7px;background:#e8f3f5;color:#365b69;font-size:10px;line-height:1.6}
+.causality-definitions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.causality-definitions article{padding:11px;border:1px solid #e1eaed;border-radius:10px;background:#fff}
+.causality-definitions b{color:#31596a;font-size:10px}
+.causality-definitions p{margin:5px 0 0;color:#627b85;font-size:9px;line-height:1.55}
+.causality-questions{margin-top:13px;padding:12px;border:1px solid #e0e9ec;border-radius:10px;background:#fff}
+.causality-questions>b{color:#31596a;font-size:10px}
+.causality-questions ol{margin:8px 0 0;padding-left:18px;color:#5d7680;font-size:9px;line-height:1.7}
+.causality-debrief>small{display:block;margin-top:12px;color:#82939a;font-size:8px;line-height:1.55}
+@media(max-width:600px){.causality-debrief{padding:12px}.causality-definitions{grid-template-columns:1fr}}
