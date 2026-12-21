@@ -107,7 +107,7 @@ else if(stage===2){$('#sim-content').innerHTML=`<div class="sim-content"><div cl
 function vitalTimelinePanel(c){
  const fr=lang==='fr',obs=answers.observations||[],last=obs.length?obs[obs.length-1].values:null;
  const base={};
- c.vitals.forEach(v=>{const n=String(v[1]).match(/-?\\d+(?:[.,]\\d+)?/g)||[];base[v[0]]=n.map(x=>x.replace(',','.'))});
+ c.vitals.forEach(v=>{const n=String(v[1]).match(/-?\d+(?:[.,]\d+)?/g)||[];base[v[0]]=n.map(x=>x.replace(',','.'))});
  const fields=[['sys',fr?'TA systolique':'САД','mmHg'],['dia',fr?'TA diastolique':'ДАД','mmHg'],['hr',fr?'Fréquence cardiaque':'ЧСС','/min'],['spo2','SpO₂','%'],['rr',fr?'Fréquence respiratoire':'ЧДД','/min'],['temp',fr?'Température':'Температура','°C']];
  const defaults={sys:base.TA?.[0]||'',dia:base.TA?.[1]||'',hr:base.FC?.[0]||'',spo2:base['SpO₂']?.[0]||'',rr:base.FR?.[0]||'',temp:base['T°']?.[0]||''};
  const values=last||defaults;
