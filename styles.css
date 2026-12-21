@@ -759,3 +759,9 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .fallback-monitor{position:absolute;right:29%;bottom:37%;background:#193442;border:5px solid #526f7e;border-radius:7px;padding:.4rem;color:#62e7b5;font-weight:800;box-shadow:0 8px 15px #263e4d66}.fallback-monitor small{display:block;font-size:.55rem;color:#c5d8df}
 .fallback-person{position:absolute;left:27%;bottom:24%;width:30px;height:70px;border-radius:18px 18px 8px 8px;background:#4d8eb0;box-shadow:0 4px 10px #263e4d66}.fallback-person i{position:absolute;left:5px;top:-20px;width:20px;height:20px;border-radius:50%;background:#d7ad8d}
 @media(max-width:600px){.hospital-3d-fallback{top:105px;height:300px}.fallback-backwall{left:31%;right:31%}}
+
+.hospital-3d-panel #hospital-3d-canvas{position:relative;z-index:2}
+.hospital-3d-heading small{line-height:1.45}
+.hospital-3d-foot{line-height:1.45}
+.hospital-3d-panel #hospital-3d-canvas{outline:none}
+@media (prefers-reduced-motion:reduce){.hospital-3d-panel *{scroll-behavior:auto}}
