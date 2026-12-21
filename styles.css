@@ -725,3 +725,6 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .catalogue-access details>summary{cursor:pointer;color:#55727c;font-size:11px;font-weight:800}
 .catalogue-access details[open]>summary{margin-bottom:16px}
 @media(max-width:700px){.lobby-hero{grid-template-columns:1fr}.lobby-hero-copy{padding:24px 20px 8px}.lobby-visual{min-height:175px}.lobby-building{transform:scale(.82)}.lobby-route{gap:6px;padding:11px 8px}.lobby-route-step{grid-template-columns:27px auto;column-gap:6px}.lobby-route-step>span{width:26px;height:26px;font-size:9px}.lobby-route-step b{font-size:9px}.lobby-route-step small{font-size:8px}.admission-grid{grid-template-columns:1fr}.lobby-register-head h3{font-size:18px}.admission-card{padding:13px}.admission-card-bottom>span{font-size:8px}}
+
+/* v2.46 multilingual selector */
+#language{min-width:132px;max-width:180px;padding:8px 10px;border:1px solid var(--line,#d9e1ea);border-radius:12px;background:var(--surface,#fff);color:var(--text,#172033);font:inherit;font-weight:700;}
