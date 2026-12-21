@@ -743,3 +743,19 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 @media(max-width:600px){.hospital-3d-heading{align-items:flex-start;flex-direction:column}.hospital-3d-heading button{align-self:flex-start}#hospital-3d-canvas{height:300px}}
 
 .hospital-3d-foot{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}.hospital-3d-foot #hospital-3d-status{font-weight:600;color:#e0fff6}
+
+.hospital-3d-panel{position:relative;isolation:isolate}
+.hospital-3d-panel #hospital-3d-canvas{position:relative;z-index:2;background:transparent}
+.hospital-3d-fallback{position:absolute;z-index:1;left:0;right:0;top:66px;height:clamp(280px,42vw,480px);overflow:hidden;background:linear-gradient(180deg,#d9e8ef 0%,#b8cbd5 65%,#8da4b1 100%);perspective:850px}
+.fallback-ceiling{position:absolute;inset:0 12% 58%;background:repeating-linear-gradient(90deg,transparent 0 22%,rgba(255,255,255,.35) 22.2% 22.5%),linear-gradient(#f4f8fa,#d8e4ea);clip-path:polygon(25% 0,75% 0,100% 100%,0 100%)}
+.fallback-backwall{position:absolute;left:35%;right:35%;top:12%;height:43%;background:linear-gradient(135deg,#dce8ee,#9fb4c0);border:4px solid #718b99;box-shadow:0 8px 20px #58718155;display:grid;place-content:center;text-align:center;color:#24495c;font-weight:800;gap:.3rem}
+.fallback-backwall small{font-size:.65rem;letter-spacing:.14em}
+.fallback-leftwall,.fallback-rightwall{position:absolute;top:0;bottom:15%;width:35%;background:linear-gradient(135deg,#eef4f7,#9fb4c0);border:2px solid #8da3af}
+.fallback-leftwall{left:-8%;clip-path:polygon(0 0,100% 17%,100% 100%,0 82%)}.fallback-rightwall{right:-8%;clip-path:polygon(0 17%,100% 0,100% 82%,0 100%)}
+.fallback-floor{position:absolute;bottom:-5%;left:0;right:0;height:52%;background:repeating-linear-gradient(90deg,transparent 0 12%,#718d9b33 12.2% 12.5%),linear-gradient(#9fb4c0,#607d8e);clip-path:polygon(32% 0,68% 0,100% 100%,0 100%)}
+.fallback-door{position:absolute;top:29%;width:15%;height:42%;background:linear-gradient(100deg,#31576d,#527a8d);border:5px solid #d5e0e6;box-shadow:0 5px 15px #29455577;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;color:white;font-size:clamp(.45rem,1vw,.7rem);transform:skewY(-7deg)}
+.fallback-door i{width:55%;height:40%;border:3px solid #b5dce9;background:linear-gradient(135deg,#8fc5d5,#e2f2f7)}.fallback-door-a{left:10%}.fallback-door-b{right:10%;transform:skewY(7deg)}
+.fallback-bed{position:absolute;left:39%;bottom:18%;width:24%;height:17%;background:#e8f0f4;border:7px solid #49697b;transform:skewY(-7deg);box-shadow:0 12px 12px #253d4c55}.fallback-bed i{position:absolute;left:7%;top:-25%;width:28%;height:60%;border-radius:50%;background:#d7ad8d}.fallback-bed b{position:absolute;inset:15% 5% 10% 35%;background:#7fa9bf}
+.fallback-monitor{position:absolute;right:29%;bottom:37%;background:#193442;border:5px solid #526f7e;border-radius:7px;padding:.4rem;color:#62e7b5;font-weight:800;box-shadow:0 8px 15px #263e4d66}.fallback-monitor small{display:block;font-size:.55rem;color:#c5d8df}
+.fallback-person{position:absolute;left:27%;bottom:24%;width:30px;height:70px;border-radius:18px 18px 8px 8px;background:#4d8eb0;box-shadow:0 4px 10px #263e4d66}.fallback-person i{position:absolute;left:5px;top:-20px;width:20px;height:20px;border-radius:50%;background:#d7ad8d}
+@media(max-width:600px){.hospital-3d-fallback{top:105px;height:300px}.fallback-backwall{left:31%;right:31%}}
