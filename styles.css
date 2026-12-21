@@ -622,3 +622,6 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .service-review-status{display:inline-flex;margin-top:7px;padding:4px 8px;border-radius:20px;background:#e8f1f3;color:#46606e;font-size:9px;font-weight:850;letter-spacing:.04em}
 .service-review-status.alert{background:#fff0e8;color:#a64b25}.service-review-status.incomplete{background:#fff7df;color:#8b6718}
 .service-review-history article ul{margin:8px 0 0;padding-left:18px;color:#526777;font-size:11px;line-height:1.55}.service-review-history article li+li{margin-top:4px}
+
+/* v2.33 — predefined lab and imaging result cards */
+.service-result-button{margin-top:9px;padding:9px 12px;border:1px solid #8cc9d0;border-radius:10px;background:#eaf7f7;color:#145b66;font-size:11px;font-weight:800;cursor:pointer}.service-result-card{margin-top:10px;padding:10px;border:1px solid #cfe2e4;border-radius:12px;background:#f6fbfb}.service-result-card article+article{border-top:1px solid #dce9ea;margin-top:10px;padding-top:10px}.service-result-card b{display:block;color:#1c4451;font-size:12px}.service-result-card p{margin:6px 0;color:#253f4c;font-size:12px;line-height:1.55}.service-result-card small{display:block;color:#607985;font-size:11px;line-height:1.55}
