@@ -130,3 +130,45 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
  main{padding:0 13px calc(105px + env(safe-area-inset-bottom))}
  .topbar{height:78px}
 }
+
+
+/* v2.12 — immersive hospital admission journey */
+.sim-layout.hospital-entry{grid-template-columns:1fr}
+.sim-layout.hospital-entry .patient-card{display:none}
+.sim-layout.hospital-entry .work-area{padding:0;background:transparent;border:0;box-shadow:none}
+.hospital-scene{background:#f9fcfd;border:1px solid #dce8ed;border-radius:20px;overflow:hidden;box-shadow:0 18px 45px rgba(18,55,77,.08)}
+.hospital-scene-top{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;padding:24px 26px 15px}
+.hospital-scene-top h2{font:800 22px Manrope;margin:7px 0 5px;color:#183a52}
+.hospital-scene-top p{font-size:11px;color:#718695;margin:0}
+.hospital-status{display:flex;align-items:center;gap:8px;background:#e8f5f2;color:#267b69;border:1px solid #d4ebe4;border-radius:30px;padding:8px 11px;font-size:8px;font-weight:800;letter-spacing:.7px;white-space:nowrap}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#32ad87;box-shadow:0 0 0 4px #d5eee7}
+.hospital-progress{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 26px 20px}
+.hospital-progress-step{display:flex;align-items:center;gap:8px;color:#92a3ae;min-width:0}
+.hospital-progress-step span{width:25px;height:25px;flex:none;border-radius:50%;display:grid;place-items:center;background:#e9eff2;font-size:10px;font-weight:800}
+.hospital-progress-step small{font-size:9px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hospital-progress-step.current{color:#197f91}.hospital-progress-step.current span{background:#1b8297;color:white;box-shadow:0 0 0 4px #dceff2}.hospital-progress-step.done{color:#26836f}.hospital-progress-step.done span{background:#dff3eb;color:#238269}
+.hospital-room-art{height:290px;position:relative;overflow:hidden;background:linear-gradient(180deg,#dcecf0 0%,#eaf3f4 65%,#c9d9dd 65%,#bdcdd2 100%);border-top:1px solid #d9e7ea;border-bottom:1px solid #d9e7ea;perspective:700px}
+.hospital-room-art:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.25),transparent 40%,rgba(24,61,81,.04)),repeating-linear-gradient(90deg,transparent 0 118px,rgba(66,111,129,.055) 119px 120px)}
+.hospital-wall-sign{position:absolute;left:5%;top:20px;background:#fff;border:1px solid #d4e4e9;border-radius:8px;padding:8px 12px;color:#2d8090;box-shadow:0 5px 15px #547b8a18;font-size:13px}
+.hospital-wall-sign b{font:800 8px Manrope;letter-spacing:1px;color:#36586a}.hospital-wall-sign small{display:block;font-size:7px;letter-spacing:1.2px;color:#8aa0aa;margin:3px 0 0 22px}
+.scene-window{position:absolute;right:8%;top:28px;width:150px;height:92px;border:7px solid #fff;border-radius:5px;background:linear-gradient(145deg,#b3d9e3,#e7f4f4);box-shadow:0 4px 12px #43687822;display:flex;gap:5px;padding:0 45px}
+.scene-window span{width:2px;background:#fff}.scene-counter{position:absolute;left:8%;bottom:52px;width:170px;height:76px;background:linear-gradient(180deg,#f9fcfc,#d7e5e8);border:1px solid #b9cdd2;border-radius:8px 8px 3px 3px;box-shadow:0 8px 15px #34596a22;transform:skewY(-2deg)}
+.counter-screen{position:absolute;left:15px;top:-35px;width:40px;height:30px;border-radius:4px;background:#173c54;color:#8ce4d9;display:grid;place-items:center;font-size:16px;box-shadow:0 4px 8px #18394b33}.counter-line{position:absolute;left:15px;right:15px;top:18px;height:5px;border-radius:4px;background:#c1d5d9}.counter-line.short{top:33px;right:65px}
+.scene-person{position:absolute;left:47%;bottom:55px;width:54px;height:115px;z-index:2;animation:person-arrive .7s ease both}
+.person-head{position:absolute;top:0;left:17px;width:22px;height:24px;border-radius:50%;background:#bd8f70;box-shadow:inset -4px -2px #9f7058}.person-body{position:absolute;top:25px;left:7px;width:42px;height:77px;border-radius:16px 16px 5px 5px;background:linear-gradient(90deg,#f7f9fa,#c7dce4);border:1px solid #a9c1cb}
+.scene-bed{position:absolute;right:13%;bottom:48px;width:260px;height:80px;z-index:3;transition:transform .5s ease}
+.bed-head{position:absolute;left:0;top:14px;width:12px;height:54px;border-radius:5px;background:#7995a2}.bed-mattress{position:absolute;left:10px;right:0;top:23px;height:20px;border-radius:9px 10px 4px 4px;background:linear-gradient(180deg,#fff,#dce9ec);border:1px solid #a8c0c8;box-shadow:0 5px 10px #315c6b22}.bed-mattress:before{content:"";position:absolute;left:15px;top:-8px;width:48px;height:20px;border-radius:10px;background:#f8fbfc;border:1px solid #d2e0e4}.bed-leg{position:absolute;left:25px;top:43px;width:5px;height:32px;background:#829ca7}.bed-leg.second{left:auto;right:15px}
+.scene-monitor{position:absolute;right:7%;bottom:112px;width:65px;height:65px;z-index:4}.monitor-screen{height:45px;border:4px solid #486879;border-radius:6px;background:#102e43;color:#73e0cb;text-align:center;font-size:12px;padding-top:4px;box-shadow:0 4px 12px #183b4c35}.monitor-screen i{display:block;font-style:normal;font-size:11px;line-height:9px}.monitor-screen small{font-size:5px;color:#a6cbd3}.monitor-stand{width:5px;height:20px;background:#7995a2;margin:auto}
+.scene-floor-line{position:absolute;bottom:0;left:0;right:0;height:45px;background:repeating-linear-gradient(90deg,transparent 0 90px,rgba(74,108,119,.08) 91px 92px);border-top:1px solid #aec4ca}
+.scene-caption{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);font-size:7px;font-weight:800;letter-spacing:2px;color:#64818d;white-space:nowrap}
+.phase-0 .scene-bed,.phase-1 .scene-bed{opacity:.35;transform:translateX(40px)}.phase-0 .scene-person{left:39%}.phase-1 .scene-person{left:44%}.phase-2 .scene-person{left:57%}.phase-3 .scene-person{left:66%;transform:translateY(12px) scale(.8);transform-origin:bottom}.phase-3 .scene-bed{transform:translateX(-5px)}
+.hospital-stage-card{display:flex;gap:16px;padding:22px 26px 15px;align-items:flex-start}
+.hospital-stage-icon{width:46px;height:46px;flex:none;border-radius:14px;background:linear-gradient(145deg,#dff4f3,#dceaf4);display:grid;place-items:center;color:#267e91;font-size:22px;box-shadow:inset 0 0 0 1px #cde5e9}
+.hospital-stage-copy{min-width:0;flex:1}.hospital-stage-copy h3{font:800 18px Manrope;color:#183c53;margin:5px 0}.hospital-stage-copy>p{font-size:11px;color:#718695;margin:0 0 14px}
+.hospital-file-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.hospital-file-grid>div{background:#f3f8fa;border:1px solid #e4edf0;border-radius:8px;padding:9px 11px;min-width:0}
+.hospital-file-grid small{display:block;font-size:8px;color:#8499a5;margin-bottom:4px}.hospital-file-grid b{display:block;font-size:10px;color:#36576a;overflow-wrap:anywhere}
+.hospital-stage-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 26px 22px;border-top:1px solid #e8eff2;margin-top:8px}
+.hospital-stage-footer>span{font-size:9px;color:#8497a3}.hospital-stage-footer .primary{margin:0;white-space:normal}
+@keyframes person-arrive{from{opacity:0;transform:translateX(-25px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:700px){.hospital-scene-top{padding:18px 16px 12px;display:block}.hospital-status{display:inline-flex;margin-top:12px}.hospital-progress{padding:10px 16px 16px;gap:4px}.hospital-progress-step{display:grid;justify-items:center;gap:5px}.hospital-progress-step small{font-size:8px}.hospital-room-art{height:230px}.scene-bed{right:7%;transform:scale(.78);transform-origin:bottom right}.phase-0 .scene-bed,.phase-1 .scene-bed{transform:translateX(20px) scale(.78)}.scene-window{width:100px;height:72px;right:5%}.scene-counter{left:5%;width:115px;transform:scale(.8);transform-origin:bottom left}.scene-person{left:44%;transform:scale(.85);transform-origin:bottom}.scene-monitor{right:4%;transform:scale(.82);transform-origin:bottom right}.hospital-stage-card{padding:17px 16px 12px;gap:11px}.hospital-stage-icon{width:38px;height:38px}.hospital-stage-copy h3{font-size:16px}.hospital-file-grid{grid-template-columns:1fr}.hospital-stage-footer{padding:12px 16px 18px;align-items:flex-start;flex-direction:column}.hospital-stage-footer .primary{width:100%}}
