@@ -474,4 +474,51 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .vital-timeline>small,.observation-debrief>small{display:block;margin-top:11px;color:#82939a;font-size:8px;line-height:1.55}
 .observation-debrief p{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid #edf1f2;font-size:10px}
 .observation-debrief p small{color:#66818b}
-@media(max-width:600px){.vital-timeline{padding:12px}.vital-entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vital-timeline-head{flex-direction:column}.vital-log-row{gap:7px}}
+@media(max-width:600px){.vital-timeline{padding:12px}.vital-entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vital-timeline-head{flex-direction:column}.vital-log-row{gap:7px}}/* v2.26 — interactive resuscitation bay and team coordination */
+.resus-room{margin:14px 0;padding:16px;border:1px solid #d5e4e9;border-radius:17px;background:linear-gradient(145deg,#fbfdfe,#edf5f7);box-shadow:0 9px 26px #17394a0a}
+.resus-room-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.resus-room-head h3{margin:5px 0;color:#20495b;font-size:16px}
+.resus-room-head p{margin:0;color:#728791;font-size:10px;line-height:1.5}
+.resus-live{padding:6px 9px;border-radius:20px;background:#edf1f3;color:#7a8c93;font-size:8px;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+.resus-live.active{background:#e2f4ed;color:#27815e}
+.resus-scene{position:relative;min-height:180px;margin:14px 0;padding:14px;overflow:hidden;border:1px solid #dce8eb;border-radius:13px;background:linear-gradient(180deg,#eaf3f5 0 67%,#dfe9ec 67% 100%)}
+.resus-scene:before{content:'';position:absolute;inset:0 0 33% 0;background:repeating-linear-gradient(90deg,transparent 0 78px,#ffffff70 79px 81px);opacity:.7}
+.resus-scene-label{position:relative;z-index:1;color:#77909a;font-size:8px;font-weight:900;letter-spacing:1px}
+.resus-scene-bed{position:absolute;left:25%;top:43%;width:43%;height:44px;border:5px solid #b4cbd2;border-radius:10px;background:#f9fcfd;box-shadow:0 9px 0 #b6cbd1}
+.resus-scene-bed:after{content:'';position:absolute;left:-9px;right:-9px;bottom:-17px;height:7px;border-radius:4px;background:#9fb8c0}
+.resus-scene-patient{position:absolute;left:17%;top:7px;width:62%;height:25px;border-radius:20px;background:#d7e9ed}
+.resus-scene-patient i{position:absolute;left:-17px;top:2px;width:22px;height:22px;border-radius:50%;background:#c9a48d}
+.resus-scene-patient b{position:absolute;left:20%;right:5%;top:8px;height:8px;border-radius:8px;background:#5c91a0}
+.resus-scene-monitor{position:absolute;right:7%;top:37%;width:65px;height:51px;padding:7px;border:3px solid #8daab3;border-radius:8px;background:#17394a;color:#71e0c3}
+.resus-scene-monitor span{display:block;font-size:17px;line-height:17px}
+.resus-scene-monitor small{display:block;color:#b6d6dc;font-size:6px}
+.resus-scene-monitor em{position:absolute;right:5px;top:4px;color:#75d8ae;font-size:8px;font-style:normal}
+.resus-scene-trolley{position:absolute;left:6%;bottom:13%;width:48px;height:38px;border:2px solid #9db8c0;border-radius:7px;background:#f9fcfd;color:#17859a;text-align:center;padding-top:4px;font-size:18px}
+.resus-scene-trolley small{display:block;color:#718993;font-size:6px}
+.resus-scene-team{position:absolute;right:10%;bottom:10%;display:flex;gap:5px}
+.resus-scene-team i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#d6e9ec;color:#346474;font-size:7px;font-style:normal;font-weight:900;border:1px solid #a9c5cc}
+.resus-activation{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px;border:1px solid #dce8eb;border-radius:11px;background:#fff}
+.resus-activation b{display:block;color:#355967;font-size:10px}
+.resus-activation small{display:block;margin-top:3px;color:#82939a;font-size:8px}
+.resus-activation button{padding:9px 12px;border:0;border-radius:9px;background:#167f91;color:#fff;font-size:9px;font-weight:900;cursor:pointer;white-space:nowrap}
+.resus-activation button:disabled{background:#e3f2ed;color:#328463;cursor:default}
+.resus-role-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:11px 0}
+.resus-role{display:flex;flex-direction:column;gap:6px;padding:10px;border:1px solid #e0e9ec;border-radius:10px;background:#fff}
+.resus-role span{color:#4b6a76;font-size:9px;font-weight:800}
+.resus-role select{width:100%;padding:7px;border:1px solid #dce7ea;border-radius:7px;background:#f9fcfd;color:#365967;font-size:9px}
+.resus-task-head{display:flex;justify-content:space-between;align-items:center;margin:14px 0 8px;color:#365967;font-size:10px}
+.resus-task-head span{color:#368397;font-weight:900}
+.resus-task-list{display:grid;gap:7px}
+.resus-task{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:8px;padding:9px;border:1px solid #e0e9ec;border-radius:9px;background:#fff;color:#526f7a;font-size:9px;line-height:1.4}
+.resus-task.done{border-color:#cfe7dc;background:#f4fbf7}
+.resus-task-check{color:#3a9a72;font-size:14px;font-weight:900}
+.resus-task button{padding:6px 8px;border:1px solid #d7e6e9;border-radius:7px;background:#eef6f7;color:#287487;font-size:8px;font-weight:800;cursor:pointer}
+.resus-task button:disabled{opacity:.7;cursor:default}
+.resus-progress{height:5px;margin:10px 0 13px;overflow:hidden;border-radius:8px;background:#e5edef}
+.resus-progress span{display:block;height:100%;border-radius:8px;background:#4b9ca5;transition:width .2s}
+.resus-event-log{padding:10px;border-radius:10px;background:#f5f9fa}
+.resus-event-log>b{color:#466873;font-size:9px}
+.resus-event-log ol{display:grid;gap:5px;margin:7px 0 0;padding-left:17px;color:#71858d;font-size:8px;line-height:1.45}
+.resus-event-log .empty{list-style:none;margin-left:-17px;color:#98a6ab}
+.resus-note{display:block;margin-top:12px;color:#82939a;font-size:8px;line-height:1.55}
+@media(max-width:600px){.resus-room{padding:12px}.resus-room-head{flex-direction:column}.resus-scene{min-height:165px}.resus-role-grid{grid-template-columns:1fr}.resus-activation{align-items:flex-start;flex-direction:column}.resus-activation button{width:100%}.resus-task{grid-template-columns:18px 1fr}.resus-task button{grid-column:2;justify-self:start}}
