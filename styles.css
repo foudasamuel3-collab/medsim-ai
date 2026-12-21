@@ -678,3 +678,50 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .rotation-exam-result>b{display:block;margin:7px 0}
 .rotation-exam-score{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid #dce7ea;color:#42616a;font-size:11px}
 @media(max-width:600px){.rotation-exam-lab{padding:11px}.rotation-exam-card{padding:10px}}
+
+/* v2.44 — immersive hospital admission lobby */
+.hospital-lobby{max-width:1180px;margin:0 auto;padding:4px 0 28px}
+.lobby-hero{position:relative;display:grid;grid-template-columns:1.15fr .85fr;min-height:260px;overflow:hidden;border-radius:22px;background:linear-gradient(115deg,#102b40 0%,#174b60 58%,#286b79 100%);color:#fff;box-shadow:0 18px 45px rgba(13,42,60,.16)}
+.lobby-hero-copy{position:relative;z-index:2;padding:30px 34px;align-self:center}
+.lobby-kicker{display:inline-block;padding:6px 10px;border:1px solid rgba(255,255,255,.25);border-radius:20px;color:#b9e3e5;font-size:10px;font-weight:800;letter-spacing:1.4px}
+.lobby-hero h2{max-width:520px;margin:16px 0 10px;color:#fff;font-size:clamp(25px,4vw,39px);line-height:1.08}
+.lobby-hero p{max-width:540px;color:#d4e5e9;font-size:13px;line-height:1.7}
+.lobby-status{display:flex;align-items:center;gap:8px;margin-top:22px;color:#e3f2f2;font-size:11px;font-weight:700}
+.lobby-live,.admission-status i{width:8px;height:8px;border-radius:50%;background:#57d6a0;box-shadow:0 0 0 4px rgba(87,214,160,.13)}
+.lobby-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:240px;background:radial-gradient(circle at 50% 40%,rgba(126,211,213,.25),transparent 58%)}
+.lobby-building{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:210px;height:165px;border:1px solid rgba(255,255,255,.3);border-radius:9px 9px 2px 2px;background:linear-gradient(145deg,#dcebed,#a9c7d0);color:#1a5262;box-shadow:0 18px 25px rgba(0,0,0,.2);transform:perspective(500px) rotateY(-8deg)}
+.lobby-building:before{content:"";position:absolute;top:-17px;left:-10px;right:-10px;height:18px;background:#d7e8e9;clip-path:polygon(5% 100%,50% 0,95% 100%)}
+.lobby-building-cross{font-size:44px;font-weight:900;color:#267e86}
+.lobby-building-windows{margin:4px 0 8px;font-size:22px;letter-spacing:9px;color:#3c8190}
+.lobby-building b{font-size:12px;letter-spacing:2px}.lobby-building small{font-size:8px;letter-spacing:1.3px}
+.lobby-floor-label{position:absolute;bottom:15px;right:20px;color:#c5e1e4;font-size:9px;letter-spacing:1.5px}
+.lobby-route{display:flex;align-items:center;gap:12px;margin:22px 0;padding:14px 18px;border:1px solid #e0e9ed;border-radius:14px;background:#fff}
+.lobby-route-step{display:grid;grid-template-columns:34px auto;column-gap:9px;align-items:center;min-width:0}
+.lobby-route-step>span{grid-row:span 2;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#edf3f5;color:#54717c;font-size:11px;font-weight:800}
+.lobby-route-step.active>span{background:#dff2ef;color:#18796d}
+.lobby-route-step b{font-size:11px;color:#294a59}.lobby-route-step small{font-size:9px;color:#81939a}
+.lobby-route-line{height:1px;flex:1;background:#dce7ea}
+.lobby-register-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:26px 0 14px}
+.lobby-register-head h3{margin:5px 0;color:#1b3d4c;font-size:21px}.lobby-register-head p{margin:0;color:#74858c;font-size:12px}
+.lobby-register-count{display:grid;place-items:center;min-width:65px;padding:8px 12px;border:1px solid #dfe9ec;border-radius:12px;background:#fff}
+.lobby-register-count b{font-size:24px;color:#245a67}.lobby-register-count small{font-size:8px;letter-spacing:1px;color:#81939a}
+.admission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.admission-card{padding:16px;border:1px solid #dfe9ec;border-radius:15px;background:#fff;box-shadow:0 5px 18px rgba(27,61,76,.045);transition:transform .18s,box-shadow .18s}
+.admission-card:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(27,61,76,.1)}
+.admission-card-top,.admission-card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.admission-number{font-size:9px;font-weight:800;letter-spacing:1px;color:#82949b}
+.admission-status{display:flex;align-items:center;gap:7px;color:#43836e;font-size:9px;font-weight:800}
+.admission-status i{width:6px;height:6px;box-shadow:none}
+.admission-main{display:flex;gap:12px;align-items:flex-start;margin:18px 0}
+.admission-patient-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:12px;background:#eaf3f5;color:#2d6d79;font-size:21px}
+.admission-main small{color:#54818b;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.7px}
+.admission-main h4{margin:4px 0;color:#1d3e4c;font-size:15px}
+.admission-main p{margin:0;color:#71838b;font-size:11px;line-height:1.5}
+.admission-card-bottom{padding-top:12px;border-top:1px solid #edf1f3}
+.admission-card-bottom>span{color:#8a989d;font-size:9px}
+.admission-card-bottom .launch{white-space:nowrap}
+.lobby-footnote{margin:13px 0;color:#91a0a5;font-size:10px}
+.catalogue-access{margin-top:24px;border-top:1px solid #e2eaed;padding-top:14px}
+.catalogue-access details>summary{cursor:pointer;color:#55727c;font-size:11px;font-weight:800}
+.catalogue-access details[open]>summary{margin-bottom:16px}
+@media(max-width:700px){.lobby-hero{grid-template-columns:1fr}.lobby-hero-copy{padding:24px 20px 8px}.lobby-visual{min-height:175px}.lobby-building{transform:scale(.82)}.lobby-route{gap:6px;padding:11px 8px}.lobby-route-step{grid-template-columns:27px auto;column-gap:6px}.lobby-route-step>span{width:26px;height:26px;font-size:9px}.lobby-route-step b{font-size:9px}.lobby-route-step small{font-size:8px}.admission-grid{grid-template-columns:1fr}.lobby-register-head h3{font-size:18px}.admission-card{padding:13px}.admission-card-bottom>span{font-size:8px}}
