@@ -329,3 +329,42 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 @keyframes staff-wait{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @keyframes transfer-cross{0%{left:-18%;opacity:0}10%{opacity:1}50%{left:43%;transform:translateX(-50%)}90%{opacity:1}100%{left:105%;opacity:0}}
 @media(max-width:700px){.handoff-panel{padding:13px}.handoff-dialogue,.handoff-grid{grid-template-columns:1fr}.handoff-footer{align-items:stretch;flex-direction:column}.handoff-footer button{width:100%}}
+
+/* v2.18 — multi-patient ward coordination board */
+.ward-board{margin:14px 0;padding:17px;border:1px solid #d6e5e9;border-radius:16px;background:linear-gradient(145deg,#f9fcfd,#edf5f7);box-shadow:0 10px 28px #17394a0a}
+.ward-board-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ward-board-head h3{margin:5px 0;color:#183d50;font-size:16px}
+.ward-board-head p{margin:0;color:#718994;font-size:10px;line-height:1.5}
+.ward-live{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:6px 9px;border-radius:20px;background:#e3f5ec;color:#28795b;font-size:8px;font-weight:900;letter-spacing:.5px}
+.ward-live i{width:6px;height:6px;border-radius:50%;background:#32a875;box-shadow:0 0 0 4px #32a87520}
+.ward-team{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0 12px}
+.ward-team-label{width:100%;font-size:8px;letter-spacing:.7px;font-weight:900;color:#78909a}
+.ward-person{display:flex;align-items:center;gap:7px;padding:7px 9px;background:#fff;border:1px solid #dfe9ec;border-radius:10px;animation:team-arrive .45s ease both}
+.ward-person>span{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#e7f2f5;color:#347e90;font-size:13px}
+.ward-person b{font-size:9px;color:#315365}
+.ward-person small{font-size:8px;color:#6b9b83}
+.ward-person small:before{content:'● ';font-size:7px;color:#42a77a}
+.ward-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.ward-counts>div{padding:10px;background:#fff;border:1px solid #e0eaed;border-radius:10px}
+.ward-counts b,.ward-counts small{display:block}
+.ward-counts b{font-size:20px;color:#277f91}
+.ward-counts small{font-size:9px;color:#708791}
+.ward-patients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.ward-patient-card{min-width:0;padding:11px;background:#fff;border:1px solid #dfe9ec;border-radius:12px;transition:transform .2s,box-shadow .2s}
+.ward-patient-card:hover{transform:translateY(-2px);box-shadow:0 8px 18px #18394a10}
+.ward-patient-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.ward-avatar{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:#edf3f7;color:#557c91;font-size:18px}
+.ward-patient-top b,.ward-patient-top small{display:block}
+.ward-patient-top b{font-size:10px;color:#294c5c}
+.ward-patient-top small{font-size:8px;color:#7a9099}
+.ward-state{margin-left:auto;padding:4px 6px;border-radius:12px;font-size:8px;font-weight:800;background:#fff2df;color:#a66b23}
+.ward-state.state-1{background:#e5f4ec;color:#287b5c}.ward-state.state-2{background:#eaf0fb;color:#526ca3}
+.ward-assignment{margin:11px 0 9px;padding-top:8px;border-top:1px solid #edf1f3}
+.ward-assignment small,.ward-assignment b{display:block}
+.ward-assignment small{font-size:8px;color:#80939b}.ward-assignment b{margin-top:3px;font-size:9px;color:#315365}
+.ward-actions{display:grid;grid-template-columns:1fr;gap:5px}
+.ward-actions button{padding:7px 8px;border:1px solid #d9e7eb;border-radius:8px;background:#f8fbfc;color:#397587;font-size:9px;font-weight:700;cursor:pointer}
+.ward-actions button:active{transform:scale(.98);background:#eaf5f7}
+.ward-note{display:block;margin-top:12px;color:#7c9098;font-size:9px;line-height:1.5}
+@keyframes team-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.ward-patients{grid-template-columns:1fr}.ward-board{padding:13px}.ward-board-head{flex-direction:column}.ward-counts{gap:6px}.ward-counts>div{padding:8px}.ward-person{flex:1 1 calc(50% - 7px)}}
