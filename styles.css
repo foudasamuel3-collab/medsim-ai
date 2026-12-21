@@ -586,3 +586,26 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .department-transfer-log .empty{display:block;color:var(--muted);font-size:11px}
 .department-note{display:block;margin-top:12px;color:#718293;font-size:10px;line-height:1.5}
 @media(max-width:760px){.department-network{padding:14px}.department-network-head{flex-direction:column}.department-current{width:100%;box-sizing:border-box}.department-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.department-tile{padding:11px}.department-record{align-items:flex-start}.department-record>span{flex-basis:40px;height:40px}}
+
+/* v2.30 — department workbench, document requests and report handoff */
+.service-workbench{margin:16px 0;padding:19px;border:1px solid #d8e6ec;border-radius:18px;background:#fff;box-shadow:0 10px 26px rgba(16,38,59,.055)}
+.service-workbench-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.service-workbench-head h3{margin:5px 0;font-size:17px;color:var(--ink)}
+.service-workbench-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}
+.service-status{padding:8px 10px;border-radius:9px;font-size:9px;font-weight:900;letter-spacing:.06em;white-space:nowrap}
+.service-status.received{background:#e5f5ee;color:#177451}.service-status.waiting{background:#fff3dc;color:#966514}
+.service-workbench-actions{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}
+.service-workbench-actions button,.service-reports button{padding:9px 12px;border:1px solid #d8e5eb;border-radius:10px;background:#f7fafb;color:#24516a;font-size:11px;font-weight:750;cursor:pointer}
+.service-workbench-actions button:disabled{opacity:.42;cursor:not-allowed}
+.service-checklist,.service-requests,.service-reports{margin-top:13px;padding:12px;border-radius:12px;background:#f6f9fb}
+.service-checklist>b,.service-requests>b,.service-reports>b{font-size:12px;color:var(--ink)}
+.service-checklist ul{display:grid;gap:6px;margin:9px 0 0;padding-left:18px;color:#536879;font-size:11px;line-height:1.45}
+.service-requests>p,.service-reports>p{margin:8px 0 0;color:var(--muted);font-size:11px}
+.service-order{display:grid;grid-template-columns:55px 1fr;gap:4px 9px;margin-top:8px;padding:9px;background:#fff;border:1px solid #e4edf1;border-radius:9px}
+.service-order>span{grid-row:span 2;color:#187b80;font-size:10px;font-weight:850}
+.service-order>b{font-size:11px}.service-order>small{font-size:10px;color:#a16c17}
+.service-reports article{margin-top:9px;padding:10px;background:#fff;border:1px solid #e4edf1;border-radius:10px}
+.service-reports article>small{color:#168084;font-size:10px;font-weight:800}
+.service-reports article p{margin:6px 0;color:#526777;font-size:11px;line-height:1.55}
+.service-safety{display:block;margin-top:12px;color:#718293;font-size:10px;line-height:1.55}
+@media(max-width:680px){.service-workbench{padding:14px}.service-workbench-head{flex-direction:column}.service-workbench-actions{display:grid;grid-template-columns:1fr}.service-workbench-actions button{width:100%}}
