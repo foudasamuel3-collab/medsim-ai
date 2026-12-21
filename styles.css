@@ -531,4 +531,28 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .resus-alarm.active b,.resus-alarm.active p{color:#a2473c}
 .resus-alarm.active button{border-color:#e6c1ba;background:#fbe8e4;color:#9d4439}
 @keyframes resus-alarm-pulse{50%{box-shadow:0 0 0 3px #d66b5520}}
-@media(max-width:600px){.resus-alarm{align-items:flex-start;flex-direction:column}.resus-alarm button{width:100%}}
+@media(max-width:600px){.resus-alarm{align-items:flex-start;flex-direction:column}.resus-alarm button{width:100%}}/* v2.28 — conditional clinical event timeline */
+.clinical-event-panel{margin:14px 0;padding:15px;border:1px solid #d6e5e9;border-radius:16px;background:#fbfdfe}
+.clinical-event-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.clinical-event-head h3{margin:5px 0;color:#315b69;font-size:15px}
+.clinical-event-count{padding:5px 8px;border-radius:20px;background:#edf4f6;color:#64818b;font-size:8px;font-weight:900;white-space:nowrap}
+.clinical-alert{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0;padding:11px;border:1px solid #dce8eb;border-radius:10px;background:#f5f9fa}
+.clinical-alert b{display:block;color:#456572;font-size:10px}
+.clinical-alert p{margin:4px 0 0;color:#6e828a;font-size:9px;line-height:1.5}
+.clinical-alert.danger{border-color:#e8c5bf;background:#fff6f4}.clinical-alert.danger b{color:#a3483c}
+.clinical-alert.warning{border-color:#eadbb8;background:#fffbf1}.clinical-alert.warning b{color:#8b6a2d}
+.clinical-alert.good{border-color:#cfe6da;background:#f4fbf7}.clinical-alert.good b{color:#347d5d}
+.clinical-alert button{flex:0 0 auto;padding:7px 9px;border:1px solid #d8e5e8;border-radius:8px;background:#fff;color:#347587;font-size:8px;font-weight:900;cursor:pointer}
+.clinical-alert button:disabled{background:#e8f4ed;color:#438264;cursor:default}
+.clinical-event-list{position:relative;display:grid;gap:0;margin:13px 0;padding:0;list-style:none}
+.clinical-event-list:before{content:'';position:absolute;left:48px;top:10px;bottom:10px;width:2px;background:#dce8eb}
+.clinical-event-list li{position:relative;display:grid;grid-template-columns:42px 1fr;gap:16px;padding:8px 0}
+.clinical-event-time{position:relative;z-index:1;align-self:start;padding:5px 2px;border-radius:7px;background:#eaf2f4;color:#557782;text-align:center;font-size:8px;font-weight:900}
+.clinical-event-list li>div{padding:2px 0}
+.clinical-event-list li b{color:#45636e;font-size:9px}
+.clinical-event-list li p{margin:3px 0 0;color:#788b92;font-size:8px;line-height:1.5}
+.clinical-event-list li.danger .clinical-event-time{background:#fae9e5;color:#a3483c}
+.clinical-event-list li.warning .clinical-event-time{background:#fbf1d9;color:#8b6a2d}
+.clinical-event-list li.good .clinical-event-time{background:#e5f4eb;color:#347d5d}
+.clinical-event-panel>small{display:block;color:#84949a;font-size:8px;line-height:1.55}
+@media(max-width:600px){.clinical-event-panel{padding:12px}.clinical-event-head{align-items:flex-start;flex-direction:column}.clinical-alert{align-items:flex-start;flex-direction:column}.clinical-alert button{width:100%}.clinical-event-list:before{left:43px}.clinical-event-list li{grid-template-columns:37px 1fr;gap:12px}}
