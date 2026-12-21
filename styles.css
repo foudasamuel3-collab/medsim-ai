@@ -521,4 +521,14 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .resus-event-log ol{display:grid;gap:5px;margin:7px 0 0;padding-left:17px;color:#71858d;font-size:8px;line-height:1.45}
 .resus-event-log .empty{list-style:none;margin-left:-17px;color:#98a6ab}
 .resus-note{display:block;margin-top:12px;color:#82939a;font-size:8px;line-height:1.55}
-@media(max-width:600px){.resus-room{padding:12px}.resus-room-head{flex-direction:column}.resus-scene{min-height:165px}.resus-role-grid{grid-template-columns:1fr}.resus-activation{align-items:flex-start;flex-direction:column}.resus-activation button{width:100%}.resus-task{grid-template-columns:18px 1fr}.resus-task button{grid-column:2;justify-self:start}}
+@media(max-width:600px){.resus-room{padding:12px}.resus-room-head{flex-direction:column}.resus-scene{min-height:165px}.resus-role-grid{grid-template-columns:1fr}.resus-activation{align-items:flex-start;flex-direction:column}.resus-activation button{width:100%}.resus-task{grid-template-columns:18px 1fr}.resus-task button{grid-column:2;justify-self:start}}/* v2.27 — simulated monitor alarm acknowledgement */
+.resus-alarm{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0;padding:11px;border:1px solid #dce7ea;border-radius:11px;background:#fff}
+.resus-alarm b{display:block;color:#56727c;font-size:8px;letter-spacing:.7px}
+.resus-alarm p{margin:5px 0;color:#6b8088;font-size:10px;font-weight:800}
+.resus-alarm small{display:block;color:#87979d;font-size:8px;line-height:1.45}
+.resus-alarm button{flex:0 0 auto;padding:8px 10px;border:1px solid #d7e5e9;border-radius:8px;background:#edf6f7;color:#287487;font-size:8px;font-weight:900;cursor:pointer}
+.resus-alarm.active{border-color:#e4b7ae;background:#fff5f3;animation:resus-alarm-pulse 1.4s ease-in-out infinite}
+.resus-alarm.active b,.resus-alarm.active p{color:#a2473c}
+.resus-alarm.active button{border-color:#e6c1ba;background:#fbe8e4;color:#9d4439}
+@keyframes resus-alarm-pulse{50%{box-shadow:0 0 0 3px #d66b5520}}
+@media(max-width:600px){.resus-alarm{align-items:flex-start;flex-direction:column}.resus-alarm button{width:100%}}
