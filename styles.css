@@ -453,3 +453,25 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .causality-questions ol{margin:8px 0 0;padding-left:18px;color:#5d7680;font-size:9px;line-height:1.7}
 .causality-debrief>small{display:block;margin-top:12px;color:#82939a;font-size:8px;line-height:1.55}
 @media(max-width:600px){.causality-debrief{padding:12px}.causality-definitions{grid-template-columns:1fr}}
+/* v2.25 — learner-entered observation timeline */
+.vital-timeline{margin:14px 0;padding:16px;border:1px solid #d5e4e9;border-radius:16px;background:linear-gradient(145deg,#fbfdfe,#f0f6f8);box-shadow:0 8px 22px #17394a08}
+.vital-timeline-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.vital-timeline-head h4{margin:5px 0;color:#244c5d;font-size:15px}
+.timeline-count{padding:5px 8px;border-radius:20px;background:#e6f1f4;color:#347487;font-size:9px;font-weight:800}
+.vital-timeline>p{margin:8px 0 13px;color:#6b818a;font-size:10px;line-height:1.55}
+.vital-entry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.vital-entry-grid label{display:flex;flex-direction:column;gap:5px;padding:9px;border:1px solid #e0e9ec;border-radius:10px;background:#fff}
+.vital-entry-grid label span{font-size:9px;font-weight:800;color:#42616d}
+.vital-entry-grid label small{font-weight:500;color:#84969d}
+.vital-entry-grid input{width:100%;min-width:0;padding:8px;border:1px solid #dce7ea;border-radius:7px;color:#254a5a;background:#fbfdfe;font-size:12px}
+.vital-entry-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.vital-entry-actions button{padding:9px 12px;border:0;border-radius:9px;background:#167f91;color:#fff;font-size:10px;font-weight:800;cursor:pointer}
+.vital-entry-actions span{font-size:8px;color:#81939a}
+.vital-log{display:grid;gap:7px;margin-top:12px}
+.vital-log-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 10px;border:1px solid #e1eaed;border-radius:9px;background:#fff;color:#5e7781;font-size:9px}
+.vital-log-row b{color:#26778a;min-width:48px}
+.vital-log-empty{padding:13px;border:1px dashed #dce7ea;border-radius:9px;text-align:center;color:#8a9ba1;font-size:9px}
+.vital-timeline>small,.observation-debrief>small{display:block;margin-top:11px;color:#82939a;font-size:8px;line-height:1.55}
+.observation-debrief p{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid #edf1f2;font-size:10px}
+.observation-debrief p small{color:#66818b}
+@media(max-width:600px){.vital-timeline{padding:12px}.vital-entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vital-timeline-head{flex-direction:column}.vital-log-row{gap:7px}}
