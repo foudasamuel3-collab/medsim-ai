@@ -203,3 +203,38 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .floor-detail-state{flex:none;padding:6px 8px;border-radius:7px;background:#e9f6f0;color:#328269;font-size:7px;font-weight:800;letter-spacing:.5px}
 #hospital-next:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.4)}
 @media(max-width:700px){.hospital-floor{padding:16px 14px}.hospital-floor-heading h3{font-size:14px}.floor-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:14px 9px}.floor-map:before{top:50%}.floor-map:after{left:50%}.floor-room{min-height:78px;padding:9px}.floor-room b{font-size:9px}.floor-room small{font-size:6px}.floor-corridor{font-size:6px;padding:4px 6px}.floor-room-detail{align-items:flex-start}.floor-detail-state{font-size:6px}}
+
+
+/* v2.14 — immersive perspective corridor */
+.hospital-corridor{margin:0 26px 18px;padding:12px 14px 10px;background:linear-gradient(180deg,#f7fbfc,#edf4f6);border:1px solid #dce8eb;border-radius:13px;overflow:hidden}
+.corridor-ceiling{height:8px;margin:0 5%;background:linear-gradient(90deg,#dce8eb,#fff 48%,#dce8eb);border-radius:8px 8px 0 0;box-shadow:0 3px 8px #31596b18}
+.corridor-back{height:30px;display:flex;justify-content:center;align-items:center;gap:14px;color:#527889;font-size:8px;font-weight:900;letter-spacing:1.5px}
+.corridor-back small{font-size:7px;color:#8ba1aa}
+.corridor-perspective{height:208px;position:relative;overflow:hidden;perspective:500px;background:linear-gradient(180deg,#e7f0f2 0%,#dbe7ea 64%,#cbdadd 100%);border:1px solid #cddde1;border-radius:9px}
+.corridor-wall{position:absolute;top:0;bottom:0;width:38%;background:linear-gradient(90deg,#d2e0e4,#edf4f5 75%);border-bottom:5px solid #aebfc4}
+.corridor-wall.left{left:0;clip-path:polygon(0 0,100% 27%,100% 76%,0 100%)}
+.corridor-wall.right{right:0;clip-path:polygon(0 27%,100% 0,100% 100%,0 76%);background:linear-gradient(270deg,#d2e0e4,#edf4f5 75%)}
+.corridor-floor{position:absolute;left:0;right:0;bottom:0;height:42%;background:repeating-linear-gradient(90deg,transparent 0 11%,#a9bec522 11.2% 11.5%),linear-gradient(180deg,#c7d7da,#e1eaec);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+.corridor-floor:after{content:"";position:absolute;left:49.5%;top:0;bottom:0;width:1px;background:#91aeb722}
+.corridor-light{position:absolute;top:8px;left:43%;width:14%;height:13px;background:#fff;border-radius:5px;box-shadow:0 0 20px 8px #fff9}
+.corridor-door{position:absolute;z-index:3;top:56px;width:18%;height:113px;padding:8px 5px 6px;border:3px solid #9db5bd;border-bottom:7px solid #829da7;border-radius:5px 5px 1px 1px;background:linear-gradient(90deg,#d5e4e8,#f7fbfc 55%,#cbdde1);color:#31576a;box-shadow:inset 0 0 0 2px #ffffffa8,4px 5px 9px #36596825;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;transition:filter .2s,transform .2s}
+.corridor-door:hover{filter:brightness(1.04);transform:translateY(-3px)}
+.corridor-door:after{content:"";position:absolute;right:9px;bottom:34px;width:4px;height:4px;border-radius:50%;background:#78949e}
+.corridor-door b{font-size:7px;letter-spacing:.35px;text-align:center;line-height:1.2}
+.corridor-door small{font-size:6px;color:#78919b}
+.door-window{position:absolute;top:9px;left:20%;width:60%;height:48px;border:3px solid #a8c0c8;border-radius:3px;background:linear-gradient(135deg,#d9edf0,#a8d1d8 55%,#eaf5f5);box-shadow:inset 0 0 8px #fff}
+.door-left{left:13%;transform:scale(.82);transform-origin:bottom center}
+.door-right{right:13%;transform:scale(.82);transform-origin:bottom center}
+.door-far{left:41%;top:43px;width:18%;height:91px;transform:scale(.72);transform-origin:bottom center;background:linear-gradient(90deg,#d1e0e4,#f8fbfc,#c8dce0)}
+.door-far .door-window{height:34px}
+.corridor-staff{position:absolute;z-index:4;bottom:31px;left:32%;width:24px;height:74px;animation:staff-walk 5s ease-in-out infinite alternate}
+.staff-head{position:absolute;top:0;left:7px;width:13px;height:15px;border-radius:50%;background:#b98262;box-shadow:inset -3px -2px #986b55}
+.staff-body{position:absolute;top:15px;left:2px;width:23px;height:43px;border-radius:8px 8px 3px 3px;background:linear-gradient(90deg,#d8f0ed,#fff,#b8d9d7);border:1px solid #9bbfbe}
+.staff-body:after{content:"+";position:absolute;top:5px;left:8px;color:#399a91;font-weight:900;font-size:10px}
+.corridor-cart{position:absolute;z-index:4;bottom:20px;right:30%;width:33px;height:31px;border:2px solid #829da6;border-top:5px solid #a9c1c8;border-radius:3px;background:#eef5f6;box-shadow:0 4px 5px #34596822}
+.corridor-cart i{display:block;font-style:normal;text-align:center;color:#3b9a91;font-size:12px;line-height:20px}
+.corridor-cart span{position:absolute;left:3px;right:3px;bottom:-6px;height:4px;border-left:2px solid #728d96;border-right:2px solid #728d96}
+.corridor-sign{position:absolute;z-index:2;top:21px;left:50%;transform:translateX(-50%);padding:4px 8px;border-radius:3px;background:#f8fbfc;border:1px solid #b8cbd0;color:#66828c;font-size:6px;font-weight:900;letter-spacing:1px}
+.corridor-hint{text-align:center;padding:9px 0 0;color:#77919c;font-size:8px;font-weight:700;letter-spacing:.2px}
+@keyframes staff-walk{from{transform:translateX(-4px)}to{transform:translateX(15px)}}
+@media(max-width:700px){.hospital-corridor{margin:0 14px 14px;padding:9px}.corridor-perspective{height:185px}.corridor-door{height:100px;top:52px}.door-far{height:82px;top:39px}.corridor-door b{font-size:6px}.corridor-staff{left:29%;transform:scale(.88);transform-origin:bottom}.corridor-cart{right:27%;transform:scale(.9);transform-origin:bottom}}
