@@ -8,7 +8,7 @@
   "description": "Simulateur pédagogique médical bilingue français-russe.",
   "icons": [
     {
-      "src": "icon.svg?v=2.10",
+      "src": "icon.svg?v=2.11",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
