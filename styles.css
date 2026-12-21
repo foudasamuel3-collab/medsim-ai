@@ -663,3 +663,6 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .rotation-summary{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:13px;padding:11px;border-top:1px solid #e1ebec;color:#42616a;font-size:11px}
 .rotation-complete{margin-left:auto;padding:6px 9px;border-radius:20px;background:#e5f4ed;color:#286b50;font-weight:850}
 @media(max-width:700px){.clinical-rotation{padding:13px}.rotation-heading{align-items:flex-start}.rotation-complete{margin-left:0}}
+
+.rotation-workbook{margin-top:16px;padding:17px;border:1px solid #dce8ed;border-radius:14px;background:#fff}.rotation-workbook h4{margin:7px 0}.rotation-workbook label{display:block;margin:12px 0;color:#365365;font-size:12px;font-weight:750}.rotation-workbook textarea{display:block;width:100%;margin-top:6px;padding:11px;border:1px solid #d9e3e8;border-radius:9px;background:#fbfdfe;color:#183247;font:inherit;font-size:13px;line-height:1.5;resize:vertical}.rotation-workbook textarea:focus{outline:2px solid #9bc9d9;border-color:#2876a8}.rotation-workbook-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}.rotation-workbook-actions span{font-size:11px;color:#28765f}
+@media(max-width:600px){.rotation-workbook{padding:12px}.rotation-workbook-actions button{width:100%}}
