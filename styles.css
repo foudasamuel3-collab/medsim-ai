@@ -609,3 +609,11 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .service-reports article p{margin:6px 0;color:#526777;font-size:11px;line-height:1.55}
 .service-safety{display:block;margin-top:12px;color:#718293;font-size:10px;line-height:1.55}
 @media(max-width:680px){.service-workbench{padding:14px}.service-workbench-head{flex-direction:column}.service-workbench-actions{display:grid;grid-template-columns:1fr}.service-workbench-actions button{width:100%}}
+
+/* v2.31 — decision-contingent service dossier review */
+.service-review-history{margin-top:13px;padding:12px;border-radius:12px;background:#eef6f7;border:1px solid #d6e8e9}
+.service-review-history>b{font-size:12px;color:var(--ink)}
+.service-review-history>p{margin:8px 0 0;color:var(--muted);font-size:11px}
+.service-review-history article{margin-top:9px;padding:10px;border-radius:10px;background:#fff;border:1px solid #dfeaec}
+.service-review-history article>small{font-size:10px;color:#177b80;font-weight:800}
+.service-review-history article p{margin:6px 0 0;color:#526777;font-size:11px;line-height:1.55}
