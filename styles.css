@@ -278,3 +278,21 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .door-far.opening{transform:perspective(220px) rotateY(-35deg);transform-origin:left center}
 @keyframes room-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){.room-interior{margin:0 14px 14px;padding:13px 12px}.room-interior-head h3{font-size:14px}.room-interior-scene{height:135px}.room-equipment{grid-template-columns:1fr}.equipment-control{padding:8px}.room-window{width:80px;right:9%}.room-monitor{right:7%;transform:scale(.88);transform-origin:bottom right}.room-iv{right:20%}.room-bed{left:28%;width:44%}}
+
+/* v2.16 — parcours de transfert et de surveillance */
+.care-journey{margin:14px 0;padding:18px;background:linear-gradient(145deg,#f7fbfc,#edf5f7);border:1px solid #d6e5e9;border-radius:16px;box-shadow:0 10px 28px #17394a0b}
+.care-journey h3{margin:5px 0 15px;color:#183d50;font-size:17px}
+.care-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.care-step{min-width:0;padding:10px 8px;border:1px solid #dce8eb;background:#fff;border-radius:11px;opacity:.62;transition:.2s}
+.care-step.current{opacity:1;border-color:#56aab5;background:#f0fbfc;box-shadow:0 0 0 2px #56aab51c}
+.care-step.done{opacity:1;border-color:#9acdbb;background:#f0faf5}
+.care-step>span{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#e6f1f4;color:#277e91;font-weight:900;margin-bottom:8px}
+.care-step.done>span{background:#d9f0e5;color:#247c5d}
+.care-step b,.care-step small{display:block}
+.care-step b{font-size:10px;line-height:1.35;color:#294c5c}
+.care-step small{font-size:8px;line-height:1.4;color:#718994;margin-top:5px}
+.care-action{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding-top:12px;border-top:1px solid #dce8eb}
+.care-action p{margin:0;color:#58717d;font-size:11px;line-height:1.5}
+.care-action .primary{white-space:nowrap}
+.care-disclaimer{display:block;margin-top:11px;color:#7a9099;font-size:9px;line-height:1.5}
+@media(max-width:700px){.care-journey{padding:13px}.care-track{grid-template-columns:1fr;gap:6px}.care-step{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:8px;padding:8px}.care-step>span{grid-row:1;margin:0}.care-step small{margin-top:2px}.care-action{align-items:stretch;flex-direction:column}.care-action .primary{width:100%}}
