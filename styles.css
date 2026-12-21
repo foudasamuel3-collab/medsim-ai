@@ -416,3 +416,25 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .voice-actions{display:flex;gap:8px;margin-top:8px}
 .voice-actions button{padding:7px 10px;border:1px solid #dce7ea;border-radius:8px;background:#fff;color:#607d88;font-size:9px;font-weight:700;cursor:pointer}
 @media(max-width:600px){.ward-voice{padding:12px}.ward-voice-head{flex-direction:column}.voice-controls{flex-wrap:wrap}.voice-controls input{flex-basis:100%}.voice-mic,.voice-send{flex:1}.voice-line{max-width:96%}}
+
+/* v2.23 — complication, causality and mortality simulation */
+.complication-panel{margin:14px 0;padding:16px;border:1px solid #e4d8c9;border-radius:16px;background:linear-gradient(145deg,#fffdfa,#f7f3ed);box-shadow:0 8px 22px #47351a0a}
+.complication-panel.severe{border-color:#e8c1b9;background:linear-gradient(145deg,#fffafa,#fbefed)}
+.complication-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.complication-head h3{margin:5px 0;color:#75483f;font-size:15px}
+.complication-flag{padding:5px 8px;border-radius:20px;background:#fff0dd;color:#986126;font-size:8px;font-weight:900;letter-spacing:.6px}
+.complication-panel.severe .complication-flag{background:#f9e1dd;color:#a33f35}
+.complication-event{margin:10px 0 7px;color:#294c5c;font-size:12px;font-weight:800;line-height:1.5}
+.complication-cause{margin:0;color:#6b7e85;font-size:10px;line-height:1.55}
+.complication-source{display:flex;flex-direction:column;gap:3px;margin-top:13px;padding-top:11px;border-top:1px solid #eadfd4}
+.complication-source b{font-size:10px;color:#385666}.complication-source small{font-size:9px;color:#7a8d94}
+.complication-rescue{display:grid;gap:7px;margin-top:10px}
+.complication-rescue .check{display:flex;align-items:flex-start;gap:8px;padding:9px 10px;border:1px solid #e3e8e9;border-radius:9px;background:#fff}
+.complication-rescue .check input{margin-top:2px;accent-color:#167f91}
+.complication-rescue .check span{font-size:10px;line-height:1.45;color:#476572}
+.complication-disclaimer{display:block;margin-top:12px;color:#829096;font-size:8px;line-height:1.5}
+.outcome.death{border:1px solid #b75a51;background:linear-gradient(145deg,#fff6f5,#f7e5e3)}
+.outcome.death h4{color:#9e342c}
+.outcome.critical{border:1px solid #d59a68;background:linear-gradient(145deg,#fffaf2,#f8eadc)}
+.outcome.complication{border:1px solid #c9d9df;background:linear-gradient(145deg,#f8fcfd,#edf4f6)}
+@media(max-width:600px){.complication-panel{padding:12px}.complication-head{flex-direction:column}.complication-flag{align-self:flex-start}}
