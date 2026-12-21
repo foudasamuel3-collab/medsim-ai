@@ -368,3 +368,25 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .ward-note{display:block;margin-top:12px;color:#7c9098;font-size:9px;line-height:1.5}
 @keyframes team-arrive{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.ward-patients{grid-template-columns:1fr}.ward-board{padding:13px}.ward-board-head{flex-direction:column}.ward-counts{gap:6px}.ward-counts>div{padding:8px}.ward-person{flex:1 1 calc(50% - 7px)}}
+
+/* v2.19 — ward event queue and staff dispatch */
+.ward-events{margin:12px 0 16px;padding:16px;border:1px solid #d6e5e9;border-radius:16px;background:#fff;box-shadow:0 8px 24px #17394a08}
+.ward-events-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ward-events-head h3{margin:5px 0;color:#183d50;font-size:16px}
+.ward-events-head p{margin:0;color:#718994;font-size:10px;line-height:1.5}
+.ward-event-trigger{padding:9px 12px;border:0;border-radius:9px;background:#167f91;color:#fff;font-size:10px;font-weight:800;white-space:nowrap;cursor:pointer;box-shadow:0 4px 12px #167f9128}
+.ward-event-trigger:active{transform:scale(.97)}
+.ward-event-list{display:grid;gap:8px;margin-top:13px}
+.ward-event{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid #f0dfc7;border-radius:11px;background:#fffaf2;animation:event-arrive .3s ease both}
+.ward-event.resolved{border-color:#d8eae0;background:#f5fbf7}
+.ward-event-symbol{display:grid;place-items:center;flex:0 0 27px;height:27px;border-radius:9px;background:#fff0d9;color:#b2762a;font-weight:900}
+.ward-event.resolved .ward-event-symbol{background:#e2f2e8;color:#2d8a62}
+.ward-event-copy{flex:1;min-width:0}
+.ward-event-copy b{font-size:10px;color:#294c5c}
+.ward-event-copy p{margin:3px 0;font-size:10px;line-height:1.45;color:#526e7b}
+.ward-event-copy small{font-size:8px;color:#82959d}
+.ward-event>button{padding:7px 9px;border:1px solid #d9e7eb;border-radius:8px;background:#fff;color:#34798b;font-size:9px;font-weight:800;white-space:nowrap;cursor:pointer}
+.ward-event>button:disabled{background:#e8f4ec;border-color:#d7e9dd;color:#428366;cursor:default}
+.ward-event-empty{padding:17px;text-align:center;border:1px dashed #dce8eb;border-radius:10px;color:#80949c;font-size:10px}
+@keyframes event-arrive{from{opacity:0;transform:translateX(-7px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:600px){.ward-events-head{flex-direction:column}.ward-event{align-items:flex-start;flex-wrap:wrap}.ward-event>button{margin-left:37px}.ward-event-copy{width:calc(100% - 45px)}}
