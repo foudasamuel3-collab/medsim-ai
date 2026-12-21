@@ -172,3 +172,34 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .hospital-stage-footer>span{font-size:9px;color:#8497a3}.hospital-stage-footer .primary{margin:0;white-space:normal}
 @keyframes person-arrive{from{opacity:0;transform:translateX(-25px)}to{opacity:1;transform:translateX(0)}}
 @media(max-width:700px){.hospital-scene-top{padding:18px 16px 12px;display:block}.hospital-status{display:inline-flex;margin-top:12px}.hospital-progress{padding:10px 16px 16px;gap:4px}.hospital-progress-step{display:grid;justify-items:center;gap:5px}.hospital-progress-step small{font-size:8px}.hospital-room-art{height:230px}.scene-bed{right:7%;transform:scale(.78);transform-origin:bottom right}.phase-0 .scene-bed,.phase-1 .scene-bed{transform:translateX(20px) scale(.78)}.scene-window{width:100px;height:72px;right:5%}.scene-counter{left:5%;width:115px;transform:scale(.8);transform-origin:bottom left}.scene-person{left:44%;transform:scale(.85);transform-origin:bottom}.scene-monitor{right:4%;transform:scale(.82);transform-origin:bottom right}.hospital-stage-card{padding:17px 16px 12px;gap:11px}.hospital-stage-icon{width:38px;height:38px}.hospital-stage-copy h3{font-size:16px}.hospital-file-grid{grid-template-columns:1fr}.hospital-stage-footer{padding:12px 16px 18px;align-items:flex-start;flex-direction:column}.hospital-stage-footer .primary{width:100%}}
+
+
+/* v2.13 — navigable hospital floor plan */
+.hospital-floor{padding:18px 26px 20px;border-top:1px solid #e6eef1;background:linear-gradient(180deg,#f7fbfc,#fff)}
+.hospital-floor-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
+.hospital-floor-heading h3{font:800 16px Manrope;color:#1b4056;margin:5px 0}
+.hospital-floor-heading p{font-size:10px;color:#7a909c;margin:0}
+.floor-level{background:#e8f2f5;color:#427184;border-radius:8px;padding:7px 9px;font-size:9px;font-weight:800;white-space:nowrap}
+.floor-map{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;padding:18px 12px 12px;background:#e8f0f2;border:1px solid #d5e2e6;border-radius:14px;overflow:hidden}
+.floor-map:before,.floor-map:after{content:"";position:absolute;pointer-events:none;background:#d4e0e4}
+.floor-map:before{left:0;right:0;top:50%;height:8px;transform:translateY(-50%);box-shadow:0 -1px #fff,0 1px #fff}
+.floor-map:after{top:0;bottom:0;left:50%;width:7px;transform:translateX(-50%);box-shadow:-1px 0 #fff,1px 0 #fff}
+.floor-corridor{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);padding:5px 9px;border-radius:5px;background:#f8fbfc;border:1px solid #d4e1e5;color:#78909a;font-size:7px;font-weight:800;letter-spacing:1px;white-space:nowrap}
+.floor-room{position:relative;z-index:2;min-height:84px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:10px;background:#fff;border:1px solid #d6e4e8;border-radius:9px;text-align:left;color:#35566a;cursor:pointer;box-shadow:0 3px 8px rgba(37,76,93,.04);transition:transform .18s,border-color .18s,box-shadow .18s}
+.floor-room:hover{transform:translateY(-2px);border-color:#85bdc8;box-shadow:0 7px 14px rgba(37,93,111,.10)}
+.floor-room.selected{border:2px solid #27899a;background:#f0faf9;box-shadow:0 0 0 3px rgba(39,137,154,.10)}
+.floor-room-icon{font-size:17px;color:#328699;line-height:1}
+.floor-room b{font-size:9px;line-height:1.25}
+.floor-room small{font-size:7px;color:#8296a0;letter-spacing:.4px}
+.floor-room i{position:absolute;right:8px;top:8px;font-style:normal;color:#82a4ad;font-size:16px}
+.floor-room.patient-room{background:#f8fcfb}.floor-room.patient-room .floor-room-icon{color:#319777}
+.floor-room.patient-room.selected{background:#ecf8f2;border-color:#319777}
+.floor-room-detail{display:flex;align-items:center;gap:12px;padding:12px;margin-top:10px;border:1px solid #dce9ec;border-radius:11px;background:#fff}
+.floor-detail-icon{width:38px;height:38px;flex:none;border-radius:11px;background:#e6f3f4;color:#278397;display:grid;place-items:center;font-size:19px}
+.floor-detail-text{min-width:0;flex:1}
+.floor-detail-text small{display:block;color:#8aa0aa;font-size:7px;font-weight:800;letter-spacing:1px}
+.floor-detail-text b{display:block;color:#284d62;font-size:11px;margin:3px 0}
+.floor-detail-text p{margin:0;color:#7a909b;font-size:9px;line-height:1.4}
+.floor-detail-state{flex:none;padding:6px 8px;border-radius:7px;background:#e9f6f0;color:#328269;font-size:7px;font-weight:800;letter-spacing:.5px}
+#hospital-next:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.4)}
+@media(max-width:700px){.hospital-floor{padding:16px 14px}.hospital-floor-heading h3{font-size:14px}.floor-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:14px 9px}.floor-map:before{top:50%}.floor-map:after{left:50%}.floor-room{min-height:78px;padding:9px}.floor-room b{font-size:9px}.floor-room small{font-size:6px}.floor-corridor{font-size:6px;padding:4px 6px}.floor-room-detail{align-items:flex-start}.floor-detail-state{font-size:6px}}
