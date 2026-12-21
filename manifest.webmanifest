@@ -3,8 +3,8 @@
   "short_name": "MEDSIM AI",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#071b52",
-  "theme_color": "#0755b9",
+  "background_color": "#0b2035",
+  "theme_color": "#0b2035",
   "description": "Simulateur pédagogique médical bilingue français-russe.",
   "icons": [
     {
