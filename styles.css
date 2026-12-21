@@ -556,3 +556,33 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .clinical-event-list li.good .clinical-event-time{background:#e5f4eb;color:#347d5d}
 .clinical-event-panel>small{display:block;color:#84949a;font-size:8px;line-height:1.55}
 @media(max-width:600px){.clinical-event-panel{padding:12px}.clinical-event-head{align-items:flex-start;flex-direction:column}.clinical-alert{align-items:flex-start;flex-direction:column}.clinical-alert button{width:100%}.clinical-event-list:before{left:43px}.clinical-event-list li{grid-template-columns:37px 1fr;gap:12px}}
+
+/* v2.29 — simulated hospital department network */
+.department-network{margin:18px 0;padding:20px;border:1px solid #dce8ee;border-radius:20px;background:linear-gradient(145deg,#fff,#f3f8fa);box-shadow:0 12px 30px rgba(16,38,59,.06)}
+.department-network-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+.department-network-head h3{margin:5px 0 6px;font-size:19px;color:var(--ink)}
+.department-network-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.department-current{display:flex;flex-direction:column;gap:5px;padding:10px 13px;border-radius:12px;background:#e6f4f4;color:#55737d;font-size:9px;font-weight:800;letter-spacing:.08em;white-space:nowrap}
+.department-current b{color:#126b70;font-size:13px;letter-spacing:0}
+.department-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.department-tile{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:13px;border:1px solid #e1eaf0;border-radius:14px;background:#fff;color:var(--ink);text-align:left;cursor:pointer;transition:.2s}
+.department-tile:hover{transform:translateY(-2px);border-color:#78b9c3;box-shadow:0 8px 18px rgba(16,38,59,.08)}
+.department-tile.current{border-color:#31989b;background:#eaf7f6;box-shadow:inset 0 0 0 1px #31989b}
+.department-tile>span{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#eaf1f6;color:#2876a8;font-size:19px}
+.department-tile b{font-size:13px}
+.department-tile small{min-height:32px;color:var(--muted);font-size:10px;line-height:1.4}
+.department-tile i{margin-top:auto;color:#187b80;font-size:9px;font-style:normal;font-weight:800;letter-spacing:.05em}
+.department-record{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:14px;padding:14px;border:1px dashed #b9cbd5;border-radius:13px;background:#fff}
+.department-record b{display:block;margin:5px 0;font-size:13px;color:var(--ink)}
+.department-record p,.department-record small{display:block;margin:3px 0;color:var(--muted);font-size:11px;line-height:1.5}
+.department-record>span{display:grid;place-items:center;flex:0 0 48px;height:48px;border-radius:50%;background:#10263b;color:#fff;font-size:12px;font-weight:800}
+.department-transfer-log{margin-top:14px;padding-top:12px;border-top:1px solid #e7eef2}
+.department-transfer-log>b{font-size:12px;color:var(--ink)}
+.department-transfer-log ol{display:grid;gap:7px;margin:9px 0 0;padding:0;list-style:none}
+.department-transfer-log li{display:grid;grid-template-columns:65px 1fr;gap:3px 10px;padding:9px 11px;border-radius:10px;background:#f5f8fa}
+.department-transfer-log li>span{grid-row:span 2;color:#178084;font-size:10px;font-weight:800}
+.department-transfer-log li>b{font-size:11px;color:var(--ink)}
+.department-transfer-log li>small{color:var(--muted);font-size:10px}
+.department-transfer-log .empty{display:block;color:var(--muted);font-size:11px}
+.department-note{display:block;margin-top:12px;color:#718293;font-size:10px;line-height:1.5}
+@media(max-width:760px){.department-network{padding:14px}.department-network-head{flex-direction:column}.department-current{width:100%;box-sizing:border-box}.department-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.department-tile{padding:11px}.department-record{align-items:flex-start}.department-record>span{flex-basis:40px;height:40px}}
