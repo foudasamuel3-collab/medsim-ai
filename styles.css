@@ -774,3 +774,8 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .lobby-3d-host .hospital-3d-foot{position:relative;z-index:4;padding:9px 13px;background:#102b3b;color:#d9edf4}
 .lobby-3d-host.has-3d .hospital-3d-fallback{display:none}
 @media(max-width:600px){.lobby-3d-host{min-height:300px}.lobby-3d-host .hospital-3d-heading{flex-direction:column;align-items:flex-start}.lobby-3d-host #lobby-hospital-3d-canvas{height:300px}.lobby-3d-host .hospital-3d-fallback{top:105px;height:300px}}
+
+/* v2.55 — preserve the lobby canvas selector and force a stable mobile viewport */
+.lobby-3d-host canvas[aria-label="Vue 3D interactive du hall hospitalier"]{display:block!important;position:relative;z-index:2;width:100%!important;height:clamp(280px,34vw,390px)!important;min-height:280px;max-width:100%;touch-action:none;}
+.lobby-3d-host.has-3d canvas[aria-label="Vue 3D interactive du hall hospitalier"]{visibility:visible;opacity:1;}
+@media(max-width:600px){.lobby-3d-host canvas[aria-label="Vue 3D interactive du hall hospitalier"]{height:300px!important;min-height:300px;}}
