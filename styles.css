@@ -765,3 +765,12 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .hospital-3d-foot{line-height:1.45}
 .hospital-3d-panel #hospital-3d-canvas{outline:none}
 @media (prefers-reduced-motion:reduce){.hospital-3d-panel *{scroll-behavior:auto}}
+
+/* v2.54 — genuine 3D hospital view directly in the Simulations lobby */
+.lobby-3d-host{position:relative;display:block;min-height:320px;overflow:hidden;border-radius:20px;background:linear-gradient(145deg,#173b50,#47798b);padding:0;isolation:isolate}
+.lobby-3d-host .hospital-3d-heading{position:relative;z-index:4;padding:12px 14px;background:rgba(13,42,58,.92)}
+.lobby-3d-host #lobby-hospital-3d-canvas{position:relative;z-index:2;display:block;width:100%;height:clamp(280px,34vw,390px);touch-action:none;cursor:grab;background:transparent}
+.lobby-3d-host .hospital-3d-fallback{top:58px;height:clamp(280px,34vw,390px)}
+.lobby-3d-host .hospital-3d-foot{position:relative;z-index:4;padding:9px 13px;background:#102b3b;color:#d9edf4}
+.lobby-3d-host.has-3d .hospital-3d-fallback{display:none}
+@media(max-width:600px){.lobby-3d-host{min-height:300px}.lobby-3d-host .hospital-3d-heading{flex-direction:column;align-items:flex-start}.lobby-3d-host #lobby-hospital-3d-canvas{height:300px}.lobby-3d-host .hospital-3d-fallback{top:105px;height:300px}}
