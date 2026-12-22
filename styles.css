@@ -779,3 +779,14 @@ button:focus-visible,.choice:focus-visible,.nav:focus-visible,select:focus-visib
 .lobby-3d-host canvas[aria-label="Vue 3D interactive du hall hospitalier"]{display:block!important;position:relative;z-index:2;width:100%!important;height:clamp(280px,34vw,390px)!important;min-height:280px;max-width:100%;touch-action:none;}
 .lobby-3d-host.has-3d canvas[aria-label="Vue 3D interactive du hall hospitalier"]{visibility:visible;opacity:1;}
 @media(max-width:600px){.lobby-3d-host canvas[aria-label="Vue 3D interactive du hall hospitalier"]{height:300px!important;min-height:300px;}}
+
+
+/* MEDSIM AI v2.56 — Babylon.js immersive hospital navigation */
+.lobby-3d-host,.hospital-scene{position:relative}
+.medsim-touch-pad{position:absolute;z-index:8;right:14px;bottom:62px;display:grid;gap:4px;justify-items:center;touch-action:none}
+.medsim-touch-pad>div{display:flex;gap:4px}
+.medsim-touch-pad button{width:42px;height:42px;border:1px solid rgba(255,255,255,.5);border-radius:13px;background:rgba(13,43,59,.78);color:#fff;font-size:17px;font-weight:800;backdrop-filter:blur(8px);touch-action:none}
+.medsim-touch-pad button:active{background:#1b8c9b;transform:scale(.96)}
+.lobby-3d-host.has-3d .hospital-3d-fallback{display:none}
+.lobby-3d-host.has-3d #lobby-hospital-3d-canvas,.hospital-scene.has-3d #hospital-3d-canvas{display:block;width:100%;height:clamp(340px,55vw,560px);min-height:340px;touch-action:none;outline:0}
+@media(max-width:600px){.lobby-3d-host.has-3d #lobby-hospital-3d-canvas,.hospital-scene.has-3d #hospital-3d-canvas{height:390px;min-height:390px}.medsim-touch-pad{right:8px;bottom:56px}.medsim-touch-pad button{width:38px;height:38px}}
